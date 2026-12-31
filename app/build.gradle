@@ -2,5 +2,5 @@ plugins { id 'com.android.application' }
 android {
   namespace 'com.maar.calculator'
   compileSdk 34
-  defaultConfig { applicationId 'com.maar.calculator'; minSdk 26; targetSdk 34; versionCode 1; versionName '1.0' }
+  defaultConfig { applicationId 'com.maar.calculator'; minSdk 26; targetSdk 34; versionCode 2; versionName '1.1' }
 }
